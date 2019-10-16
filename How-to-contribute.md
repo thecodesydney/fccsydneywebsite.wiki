@@ -1,7 +1,8 @@
 # Pre-requisites
-* Make sure you have Git installed
+* Make sure you have Git installed in your machine
+* Request Code.Sydney for you to be added as a contributor
 
-# Steps to get a copy of the application to your local machine <br/>
+# Steps to apply your contribution to the project <br/>
 1. Using Visual Studio Code Terminal, issue 'git clone -b staging-branch https://github.com/thecodesydney/fccsydneywebsite.git' <br/>
 2. You will then get a copy of the application in your local machine. <br/>
 3. Do your code changes. <br/>
